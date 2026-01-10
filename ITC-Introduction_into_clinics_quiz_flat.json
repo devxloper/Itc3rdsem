@@ -1,0 +1,2002 @@
+[
+  {
+    "S.no": 1,
+    "Question": "Which of the following type of percussion is used to compare sounds in symmetrical sides of body?",
+    "Correct Option": "comparative ",
+    "Option1": "comparative ",
+    "Option2": "topographic",
+    "Option3": "direct",
+    "Option4": "indirect",
+    "Option5": "parallel"
+  },
+  {
+    "S.no": 2,
+    "Question": "Which of the following is normal skin color for adults ?",
+    "Correct Option": "pale-pink",
+    "Option1": "pale-pink",
+    "Option2": "pale",
+    "Option3": "red",
+    "Option4": "yellowish",
+    "Option5": "bluish"
+  },
+  {
+    "S.no": 3,
+    "Question": "Which of the following is best method to assess moisture of skin?",
+    "Correct Option": "inspection-palpation",
+    "Option1": "inspection-palpation",
+    "Option2": "palpation-auscultation",
+    "Option3": "palpation-percussion",
+    "Option4": "percussion-auscultation",
+    "Option5": "inspection-percussion"
+  },
+  {
+    "S.no": 4,
+    "Question": "Which of the following type of skin is typical for healthy person?",
+    "Correct Option": "mild level of moisture",
+    "Option1": "mild level of moisture",
+    "Option2": "dry",
+    "Option3": "oily",
+    "Option4": "moist",
+    "Option5": "high moist"
+  },
+  {
+    "S.no": 5,
+    "Question": "Which of the following respiratory rate is normal?",
+    "Correct Option": "16-20 per min",
+    "Option1": "16-20 per min",
+    "Option2": "10-12 per min",
+    "Option3": "20-29 per min",
+    "Option4": "30-45 per min",
+    "Option5": "45-60 per min "
+  },
+  {
+    "S.no": 6,
+    "Question": "Which of the following terms define meaning of term\"auscultation\"?",
+    "Correct Option": "hearing different breathing sounds ",
+    "Option1": "hearing different breathing sounds ",
+    "Option2": "tapping of chest",
+    "Option3": "inspection of chest",
+    "Option4": "pressing of chest",
+    "Option5": "pain region determining"
+  },
+  {
+    "S.no": 7,
+    "Question": "Which of the following features characterize hypersthenic type of constitution?",
+    "Correct Option": "predominance of abdomen over chest ",
+    "Option1": "predominance of abdomen over chest ",
+    "Option2": "proportionality of limbs and torso",
+    "Option3": "predominance of height over mass",
+    "Option4": "small parenchymal organs",
+    "Option5": "predominance of limbs over abdomen"
+  },
+  {
+    "S.no": 8,
+    "Question": "Which intercostal space apex beat is located?",
+    "Correct Option": "V",
+    "Option1": "V",
+    "Option2": "III",
+    "Option3": "IV",
+    "Option4": "VI",
+    "Option5": "VII"
+  },
+  {
+    "S.no": 9,
+    "Question": "Which of the following answers demonstrates the absolute dullness of heart?",
+    "Correct Option": "borders of heart not covered by lungs",
+    "Option1": "borders of heart not covered by lungs",
+    "Option2": "borders of vascular bunch",
+    "Option3": "truth borders of heart",
+    "Option4": "location of apex beat",
+    "Option5": "projection of valves on the chest wall"
+  },
+  {
+    "S.no": 10,
+    "Question": "Which of the following  are all points for cardiac auscultation?",
+    "Correct Option": "Aortic, pulmonic, tricuspid, mitral, Erb's point",
+    "Option1": "Aortic, pulmonic, tricuspid, mitral, Erb's point",
+    "Option2": "Aortic, pulmonic, tricuspid, mitral",
+    "Option3": "Aortic, pulmonic, tricuspid, Erb's point",
+    "Option4": "Aortic, pulmonic, mitral, Erb's point",
+    "Option5": "Aortic, tricuspid, mitral, Erb's point"
+  },
+  {
+    "S.no": 11,
+    "Question": "Which of the following arteries is palpable for pulse examination?",
+    "Correct Option": "a. radialis",
+    "Option1": "a. radialis",
+    "Option2": "a. mammaria interna",
+    "Option3": "a. axillaris",
+    "Option4": "a. subclavia",
+    "Option5": "a. ulnaris"
+  },
+  {
+    "S.no": 12,
+    "Question": "What is the name of the device that is used to take an ECG?",
+    "Correct Option": "Electrocardiograph",
+    "Option1": "Electrocardiograph",
+    "Option2": "Stethoscope",
+    "Option3": "Ophthalmoscope",
+    "Option4": "Otoscope",
+    "Option5": "Sphygmomanometer"
+  },
+  {
+    "S.no": 13,
+    "Question": "Which term for heart rate more than 100 beats per minute?",
+    "Correct Option": "Tachycardia",
+    "Option1": "Tachycardia",
+    "Option2": "Hypertension",
+    "Option3": "Arrhythmia",
+    "Option4": "Bradycardia",
+    "Option5": "Hypotension"
+  },
+  {
+    "S.no": 14,
+    "Question": "In which of the following areas gallbladder is projected onto anterior abdominal wall?",
+    "Correct Option": "right hypochondriac",
+    "Option1": "right hypochondriac",
+    "Option2": "epigastric ",
+    "Option3": "left hypochondriac",
+    "Option4": "left lumbar",
+    "Option5": "umbilical "
+  },
+  {
+    "S.no": 15,
+    "Question": "What is the normal size of the liver on right midclavicular line according to Kurlov?",
+    "Correct Option": "9 cm",
+    "Option1": "9 cm",
+    "Option2": "7 cm",
+    "Option3": "5 cm",
+    "Option4": "6 cm",
+    "Option5": "4 cm"
+  },
+  {
+    "S.no": 16,
+    "Question": "Which of the following substance chief cells of the glands of the stomach secrete?",
+    "Correct Option": "Pepsinogen",
+    "Option1": "Pepsinogen",
+    "Option2": "Hydrochloric acid",
+    "Option3": "Mucus",
+    "Option4": "Inorganic substances",
+    "Option5": "Electrolytes"
+  },
+  {
+    "S.no": 17,
+    "Question": "During palpating the abdomen, dotor should begin with:",
+    "Correct Option": "from painless area",
+    "Option1": "from painless area",
+    "Option2": "with painful area",
+    "Option3": " from epigastric area",
+    "Option4": "from the area most convenient for patient",
+    "Option5": "from any area"
+  },
+  {
+    "S.no": 18,
+    "Question": "Which of the following parts are distinguished in gallbladder?",
+    "Correct Option": "bottom, body, neck",
+    "Option1": "bottom, body, neck",
+    "Option2": "cardiac part, bottom, body, pyloric part",
+    "Option3": "head, body, tail",
+    "Option4": "right lobe, left lobe",
+    "Option5": "head, neck, body"
+  },
+  {
+    "S.no": 19,
+    "Question": "Where is the cecum on palpation?",
+    "Correct Option": "in the right iliac region",
+    "Option1": "in the right iliac region",
+    "Option2": "in the left iliac region",
+    "Option3": "epigastric region",
+    "Option4": "left subcostal region",
+    "Option5": "in the right subcostal region"
+  },
+  {
+    "S.no": 20,
+    "Question": "Which of the following organs is the largest digestive gland?",
+    "Correct Option": "liver",
+    "Option1": "liver",
+    "Option2": "gallbladder",
+    "Option3": "the spleen",
+    "Option4": "the pancreas",
+    "Option5": "the small intestine"
+  },
+  {
+    "S.no": 21,
+    "Question": "Which of the following type of percussion used to determine apex of lungs?",
+    "Correct Option": "topographic",
+    "Option1": "topographic",
+    "Option2": "indirect",
+    "Option3": "comparative",
+    "Option4": "direct",
+    "Option5": "parallel"
+  },
+  {
+    "S.no": 22,
+    "Question": "The following information is recorded in the health history. “The patient completed 7 grade. He currently lives with his wife and children. He works as an architect for a private company. He eats regularly”. Which of the history part these data belong to?",
+    "Correct Option": "personal and social history",
+    "Option1": "personal and social history",
+    "Option2": "chief complaints",
+    "Option3": "present illness",
+    "Option4": "general survey",
+    "Option5": "past history"
+  },
+  {
+    "S.no": 23,
+    "Question": "Which of the following options is defined by palpation?",
+    "Correct Option": "elasticity of chest",
+    "Option1": "elasticity of chest",
+    "Option2": "type of chest",
+    "Option3": "respiratory noises",
+    "Option4": "chest expansion",
+    "Option5": "breath sounds"
+  },
+  {
+    "S.no": 24,
+    "Question": "Which of the following is normal percussion sound over chest?",
+    "Correct Option": "resonant",
+    "Option1": "resonant",
+    "Option2": "vesicular ",
+    "Option3": "hyperresonant",
+    "Option4": "tympanic",
+    "Option5": "bronchial"
+  },
+  {
+    "S.no": 25,
+    "Question": "In policlinics during physical examination of patient doctor said about presence of underweight. Which of the following range of body mass index characterizes this conclusion?",
+    "Correct Option": "less than 18,5 kg/m2",
+    "Option1": "less than 18,5 kg/m2",
+    "Option2": "30-34,9 kg/m2",
+    "Option3": "25-29,9kg/m2",
+    "Option4": "18,5-24,9kg/m2",
+    "Option5": "more than 40 kg/m2"
+  },
+  {
+    "S.no": 26,
+    "Question": "Which of the following options characterizes obesity II degree?",
+    "Correct Option": "35-39,9 kg/m2",
+    "Option1": "35-39,9 kg/m2",
+    "Option2": "25-29,9kg/m2",
+    "Option3": "less than 18,5 kg/m2",
+    "Option4": "30-34,9 kg/m2",
+    "Option5": "more than 40 kg/m2"
+  },
+  {
+    "S.no": 27,
+    "Question": "How many centimeters is normal mobility of lung on right midclavicular line?",
+    "Correct Option": "4-6 cm",
+    "Option1": "4-6 cm",
+    "Option2": "2-3 cm",
+    "Option3": "6-8 cm",
+    "Option4": "1-2 cm",
+    "Option5": "8-10 cm"
+  },
+  {
+    "S.no": 28,
+    "Question": "Which of the following line is maximal mobility on?",
+    "Correct Option": "midaxillar",
+    "Option1": "midaxillar",
+    "Option2": "midclavicular",
+    "Option3": "scapular",
+    "Option4": "parasternal",
+    "Option5": "posterior axillar"
+  },
+  {
+    "S.no": 29,
+    "Question": "Which of the following line is impossible to determine inferior border of left lung on?",
+    "Correct Option": "left parasternal",
+    "Option1": "left parasternal",
+    "Option2": "left vertebral",
+    "Option3": "left midaxillar",
+    "Option4": "left posterior axillar",
+    "Option5": "left scapular"
+  },
+  {
+    "S.no": 30,
+    "Question": "Which of the following rib inferior border of lung located on anterior axillar line?",
+    "Correct Option": "VII",
+    "Option1": "VII",
+    "Option2": "V",
+    "Option3": "VI",
+    "Option4": "VIII",
+    "Option5": "IX"
+  },
+  {
+    "S.no": 31,
+    "Question": "А 30-year-old man is admitted to the hospital with respiratory disease. During physical examination doctor found a change in percussion sound over his left lung. Which rib is normal level of lower border of left lung on midaxillary line? ",
+    "Correct Option": "VIII",
+    "Option1": "VIII",
+    "Option2": "VII",
+    "Option3": "V",
+    "Option4": "VI ",
+    "Option5": "IV"
+  },
+  {
+    "S.no": 32,
+    "Question": "Patient P., 28 years old. Complains of scratching, pain when swallowing, a feeling of a foreign body in the throat. The examination revealed enlarged cervical lymph nodes. Which groups of lymph nodes are often palpated normally?",
+    "Correct Option": "submandibular",
+    "Option1": "submandibular",
+    "Option2": "cervical",
+    "Option3": "popliteal",
+    "Option4": "submental",
+    "Option5": "subclavian"
+  },
+  {
+    "S.no": 33,
+    "Question": "A 30-year-old woman was hospitalized with a respiratory illness. What is the sign of the abdominal type of breathing will be during the examination",
+    "Correct Option": "breathing is carried out by contraction of the muscles of the abdominal wall",
+    "Option1": "breathing is carried out by contraction of the muscles of the abdominal wall",
+    "Option2": "breathing is carried out by contraction of the muscles of the diaphragm",
+    "Option3": "breathing is carried out by contraction of intercostal muscles",
+    "Option4": "breathing is carried out by reducing the internal oblique abdominal muscles",
+    "Option5": "breathing is carried out by contraction of intercostal muscles and diaphragm"
+  },
+  {
+    "S.no": 34,
+    "Question": "Which of the following cervical vertebra is upper border of lung from back side?",
+    "Correct Option": "VII",
+    "Option1": "VII",
+    "Option2": "VI ",
+    "Option3": "V",
+    "Option4": "IV",
+    "Option5": "III"
+  },
+  {
+    "S.no": 35,
+    "Question": "Which of the following is normal width of Krenig?",
+    "Correct Option": "6-8cm",
+    "Option1": "6-8cm",
+    "Option2": "4-5cm",
+    "Option3": "3-4 cm",
+    "Option4": "8-9cm",
+    "Option5": "11-15cm"
+  },
+  {
+    "S.no": 36,
+    "Question": "From where doctor should start tapping for determining upper border of lung on anterior surface?",
+    "Correct Option": "middle of claviculae",
+    "Option1": "middle of claviculae",
+    "Option2": "3-4 cm above claviculae",
+    "Option3": "III intercostal space",
+    "Option4": "II intercostal space",
+    "Option5": "From sternal notch"
+  },
+  {
+    "S.no": 37,
+    "Question": "which of following is possible to listen to tracheal breath sound?",
+    "Correct Option": "above trachea",
+    "Option1": "above trachea",
+    "Option2": "above scapulae",
+    "Option3": "above apex of lungs",
+    "Option4": "on anterior surface of thorax ",
+    "Option5": "interscapular region "
+  },
+  {
+    "S.no": 38,
+    "Question": "which of following is possible to listen to bronchovesicular breath sound?",
+    "Correct Option": "peristernal region ",
+    "Option1": "peristernal region ",
+    "Option2": "above scapulae",
+    "Option3": "above apex of lungs",
+    "Option4": "on lateral surface of thorax ",
+    "Option5": "above trachea"
+  },
+  {
+    "S.no": 39,
+    "Question": "Which unit diastolic blood pressure is measured in?",
+    "Correct Option": "mm Hg",
+    "Option1": "mm Hg",
+    "Option2": "cm Ag",
+    "Option3": "mm Ag",
+    "Option4": "Pa",
+    "Option5": "sec"
+  },
+  {
+    "S.no": 40,
+    "Question": "Which variant is normal location of upper relative border of heart?",
+    "Correct Option": "III rib",
+    "Option1": "III rib",
+    "Option2": "III intercostal space",
+    "Option3": "IV rib",
+    "Option4": "IV intercostal space",
+    "Option5": "V intercostal space"
+  },
+  {
+    "S.no": 41,
+    "Question": "Which degree is mild arterial hypertension?",
+    "Correct Option": "I",
+    "Option1": "I",
+    "Option2": "II",
+    "Option3": "III",
+    "Option4": "IV",
+    "Option5": "isolated"
+  },
+  {
+    "S.no": 42,
+    "Question": "Which position of the electrode is need for registration V3 chest lead for ECG?",
+    "Correct Option": "halfway between V2 and V4",
+    "Option1": "halfway between V2 and V4",
+    "Option2": "IV intercostal space at left sternal edge",
+    "Option3": "IV intercostal space at right sternal edge",
+    "Option4": "midclavicular line in the V intercostal space",
+    "Option5": "anterior axillary line in the V intercostal space"
+  },
+  {
+    "S.no": 43,
+    "Question": "Which of the following term is used for high blood pressure?",
+    "Correct Option": "Hypertension",
+    "Option1": "Hypertension",
+    "Option2": "Hypotension",
+    "Option3": "Arrhythmia",
+    "Option4": " Bradycardia",
+    "Option5": "Tachycardia"
+  },
+  {
+    "S.no": 44,
+    "Question": "Which of the following is not determined by percussion? ",
+    "Correct Option": "Valves sounds",
+    "Option1": "Valves sounds",
+    "Option2": "Relative borders of heart",
+    "Option3": "Area of heart not covered by lungs",
+    "Option4": "Width of vascular bunch",
+    "Option5": "Absolute borders of heart"
+  },
+  {
+    "S.no": 45,
+    "Question": "Which of the following on ECG reflects the contraction of ventricles?",
+    "Correct Option": "QRS",
+    "Option1": "QRS",
+    "Option2": "PR",
+    "Option3": "PQ",
+    "Option4": "ST",
+    "Option5": "T"
+  },
+  {
+    "S.no": 46,
+    "Question": "Which variant is determined as left border of heart absolute dullness?",
+    "Correct Option": "1-2 cm medially from left relative dullness of heart",
+    "Option1": "1-2 cm medially from left relative dullness of heart",
+    "Option2": "2-3 cm medially from relative dullness of heart",
+    "Option3": "1-2 cm medially from left midclavicular line",
+    "Option4": "on 1-2 cm laterally from left midclavicular line",
+    "Option5": "on 1-2 cm laterally from relative dullness of heart"
+  },
+  {
+    "S.no": 47,
+    "Question": "Which of the following is normal width of vascular bunch?",
+    "Correct Option": "5-6 cm",
+    "Option1": "5-6 cm",
+    "Option2": "3-4 cm",
+    "Option3": "1-2 cm",
+    "Option4": "7-8 cm",
+    "Option5": "9-10 cm"
+  },
+  {
+    "S.no": 48,
+    "Question": "Which of the following artery is not available for palpation?",
+    "Correct Option": "A. coronary",
+    "Option1": "A. coronary",
+    "Option2": "A. brachialis",
+    "Option3": "A. carotis",
+    "Option4": "A. popliteal",
+    "Option5": "A. dorsalis pedis"
+  },
+  {
+    "S.no": 49,
+    "Question": "What is the category of blood pressure is 160/75 mmHg?",
+    "Correct Option": "Isolated systolic hypertension",
+    "Option1": "Isolated systolic hypertension",
+    "Option2": "Normal",
+    "Option3": "High-normal",
+    "Option4": "I degree of arterial hypertension",
+    "Option5": "Optimum"
+  },
+  {
+    "S.no": 50,
+    "Question": "Which of the following answers is related to I degree of arterial hypertension?",
+    "Correct Option": "140-159 mm Hg/90-99 mm Hg",
+    "Option1": "140-159 mm Hg/90-99 mm Hg",
+    "Option2": "130-139 mm Hg/85-89 mm Hg",
+    "Option3": "120-129 mm Hg/80-84 mm Hg",
+    "Option4": "160-179 mm Hg/100-109 mm Hg",
+    "Option5": "> 180 mm Hg/ >110 mm Hg"
+  },
+  {
+    "S.no": 51,
+    "Question": "Which leads reflect septal wall of the left ventricle on ECG?",
+    "Correct Option": "V1-V2",
+    "Option1": "V1-V2",
+    "Option2": "I, avL",
+    "Option3": "V3-V4",
+    "Option4": "II, III, avF",
+    "Option5": "V5-V6"
+  },
+  {
+    "S.no": 52,
+    "Question": "Which process of the heart reflects R- wave on ECG?",
+    "Correct Option": "depolarization of ventricles",
+    "Option1": "depolarization of ventricles",
+    "Option2": "depolarization of left atrium",
+    "Option3": "atrioventricular conduction",
+    "Option4": "repolarization of atriums",
+    "Option5": "depolarization of right atrium"
+  },
+  {
+    "S.no": 53,
+    "Question": "What is the standard recording speed of ECG used for adults?",
+    "Correct Option": "25 mm/sec",
+    "Option1": "25 mm/sec",
+    "Option2": "10 mm/sec",
+    "Option3": "50 mm/sec",
+    "Option4": "100 mm/sec",
+    "Option5": "200 mm/sec"
+  },
+  {
+    "S.no": 54,
+    "Question": "Which of the following answers demonstrates the approximate normal sizes of the spleen?",
+    "Correct Option": "width 4-6 cm, length 6-8 cm",
+    "Option1": "width 4-6 cm, length 6-8 cm",
+    "Option2": "width 2-3 cm, length 4-5 cm",
+    "Option3": "width 3-5 cm, length 4-6 cm",
+    "Option4": "width 2-4 cm, length 5-7 cm",
+    "Option5": "width 5-8 cm, length 8-10 cm"
+  },
+  {
+    "S.no": 55,
+    "Question": "What is the purpose of urinalysis according to Nechiporenko?",
+    "Correct Option": "To determine the ratio of leukocytes and erythrocytes in 1 ml of urine",
+    "Option1": "To determine the ratio of leukocytes and erythrocytes in 1 ml of urine",
+    "Option2": "To determine the density of urine",
+    "Option3": "To detect glucose and\nketone bodies in the urine",
+    "Option4": "To determinedensity of urine",
+    "Option5": "To detect protein in the urinary tract"
+  },
+  {
+    "S.no": 56,
+    "Question": "How many lines does doctor check during percussion of liver by Obraztsov?",
+    "Correct Option": 5,
+    "Option1": 5,
+    "Option2": 4,
+    "Option3": 3,
+    "Option4": 2,
+    "Option5": 1
+  },
+  {
+    "S.no": 57,
+    "Question": "Which factor is necessary for the absorption of vitamin B12?",
+    "Correct Option": "Pepsin",
+    "Option1": "Pepsin",
+    "Option2": "Gastrin",
+    "Option3": "Folic acid",
+    "Option4": "Hydrochloric acid",
+    "Option5": "Gastromucoprotein"
+  },
+  {
+    "S.no": 58,
+    "Question": "Which indicator can be judged about kidney concentration function?",
+    "Correct Option": "Urine relative density",
+    "Option1": "Urine relative density",
+    "Option2": " Daily diuresis \n",
+    "Option3": "Protein content in urine",
+    "Option4": "Urine pH ",
+    "Option5": "The number of red blood cells in 1 ml of urine"
+  },
+  {
+    "S.no": 59,
+    "Question": "Which type of physical examination doctor uses for assessment muscle tension on the anterior abdominal wall?",
+    "Correct Option": "superficial palpation",
+    "Option1": "superficial palpation",
+    "Option2": "deep sliding palpation",
+    "Option3": "topographic percussion",
+    "Option4": "comparative percussion",
+    "Option5": "auscultation"
+  },
+  {
+    "S.no": 60,
+    "Question": "Which of the following is right sequence of urine formation stages?",
+    "Correct Option": "filtration-reabsorption-secretion",
+    "Option1": "filtration-reabsorption-secretion",
+    "Option2": "filtration-secretion-reabsorption",
+    "Option3": "reabsorption-secretion-filtration",
+    "Option4": "reabsorption-filtration-secretion",
+    "Option5": "secretion-reabsorption-filtration"
+  },
+  {
+    "S.no": 61,
+    "Question": "Which type of physical examination doctor checks symptom of Pasternatsky ?",
+    "Correct Option": "Percussion of kidney",
+    "Option1": "Percussion of kidney",
+    "Option2": "Palpation of liver",
+    "Option3": "Percussion of liver",
+    "Option4": "Auscultation of abdomen",
+    "Option5": "Palpation of kidney"
+  },
+  {
+    "S.no": 62,
+    "Question": "Which of the following hormones promotes the conversion of glycogen to glucose?",
+    "Correct Option": "Glucagon ",
+    "Option1": "Glucagon ",
+    "Option2": "Insulin",
+    "Option3": "Gastrin ",
+    "Option4": "Pepsin",
+    "Option5": "Trypsin"
+  },
+  {
+    "S.no": 63,
+    "Question": "Which of the following gland has mixed secretion?",
+    "Correct Option": "Pancreas",
+    "Option1": "Pancreas",
+    "Option2": "Parathyroid glands",
+    "Option3": "Parotid gland",
+    "Option4": "Liver",
+    "Option5": "Thyroid gland"
+  },
+  {
+    "S.no": 64,
+    "Question": "Which of the following organs does not belong to the digestive tract?",
+    "Correct Option": "gall bladder",
+    "Option1": "gall bladder",
+    "Option2": "oral cavity",
+    "Option3": "the stomach ",
+    "Option4": "small intestine",
+    "Option5": "large intestine"
+  },
+  {
+    "S.no": 65,
+    "Question": "Which of the following organ disease indicate girdle pain in the upper abdomen?",
+    "Correct Option": "Pancreas",
+    "Option1": "Pancreas",
+    "Option2": "Caecum",
+    "Option3": "Stomach",
+    "Option4": "liver stomach",
+    "Option5": "Sigmoid colon"
+  },
+  {
+    "S.no": 66,
+    "Question": "Which organ disease is urography used for?",
+    "Correct Option": "Kidney",
+    "Option1": "Kidney",
+    "Option2": "Heart",
+    "Option3": "Intestine",
+    "Option4": "Pancreas",
+    "Option5": "Gallbladder"
+  },
+  {
+    "S.no": 67,
+    "Question": "What is the normal maximum mobility of the lower liver during inhalation?",
+    "Correct Option": "1-1,5 cm ",
+    "Option1": "1-1,5 cm ",
+    "Option2": "2 sm",
+    "Option3": "3 sm",
+    "Option4": "4 sm",
+    "Option5": "5 sm"
+  },
+  {
+    "S.no": 68,
+    "Question": "What method is most effective in the study of the esophagus?",
+    "Correct Option": "Esophagogastroduodenoscopy",
+    "Option1": "Esophagogastroduodenoscopy",
+    "Option2": "Ultrasound scan",
+    "Option3": "X-ray",
+    "Option4": "Percussion",
+    "Option5": "Auscultation"
+  },
+  {
+    "S.no": 69,
+    "Question": "Which line is the first in percussion of liver according to Kurlov?",
+    "Correct Option": "right midclavicular",
+    "Option1": "right midclavicular",
+    "Option2": "anterior midline",
+    "Option3": "left midclavicular",
+    "Option4": "left costal arch",
+    "Option5": "right parasternal"
+  },
+  {
+    "S.no": 70,
+    "Question": "What organ is located in the epigastric region?",
+    "Correct Option": "left lobe of the liver",
+    "Option1": "left lobe of the liver",
+    "Option2": "gallbladder",
+    "Option3": "left kidney",
+    "Option4": "transverse colon",
+    "Option5": "bladder"
+  },
+  {
+    "S.no": 71,
+    "Question": "What is splenomegaly?",
+    "Correct Option": "enlargement of the spleen",
+    "Option1": "enlargement of the spleen",
+    "Option2": "liver enlargement",
+    "Option3": "reducing of liver sizes",
+    "Option4": "absence of the spleen",
+    "Option5": "reducing the size of the spleen"
+  },
+  {
+    "S.no": 72,
+    "Question": "A 65-year-old woman was hospitalized with heart disease. Position: sitting, legs were down. Which of the following posture is it?",
+    "Correct Option": "forced",
+    "Option1": "forced",
+    "Option2": "active ",
+    "Option3": "passive",
+    "Option4": "dyspnea",
+    "Option5": "medium"
+  },
+  {
+    "S.no": 73,
+    "Question": "A 65-year-old woman was hospitalized. Consciousness: delaying answering the questions, weakened reaction to verbal and painful irritations. Which of the following consciousness level is it?",
+    "Correct Option": "stupor",
+    "Option1": "stupor",
+    "Option2": "clear",
+    "Option3": "sopor",
+    "Option4": "coma",
+    "Option5": "medium"
+  },
+  {
+    "S.no": 74,
+    "Question": "A 65-year-old woman was hospitalized. Consciousness: not answering the questions, no reaction to verbal irritation, only react to pain. Which of the following consciousness level is it?",
+    "Correct Option": "sopor",
+    "Option1": "sopor",
+    "Option2": "clear",
+    "Option3": "stupor",
+    "Option4": "coma",
+    "Option5": "medium"
+  },
+  {
+    "S.no": 75,
+    "Question": "A female, 70 years old, came to hospital with fever, headache, jaw pain, pain intense along the course of the superficial temporal artery.  Which of the following location is temporale artery palpated? ",
+    "Correct Option": "in temporal fossa",
+    "Option1": "in temporal fossa",
+    "Option2": "in cubital fossa",
+    "Option3": "in the armpit ",
+    "Option4": "on the head of the humerus",
+    "Option5": "area  of the medial malleolus"
+  },
+  {
+    "S.no": 76,
+    "Question": "A 43-year-old woman presented for examination with complaints of headache, tinnitus, nausea, and chest pain. Which borders are included in the definition of absolute dullness of the heart?",
+    "Correct Option": "Upper, right, left",
+    "Option1": "Upper, right, left",
+    "Option2": "Upper, central, lower",
+    "Option3": "Upper, right, vascular bunch ",
+    "Option4": "Right, lower, upper",
+    "Option5": "Upper, right, lower"
+  },
+  {
+    "S.no": 77,
+    "Question": "An 18-year-old girl came for examination. Which intercostal space is used as a reference point for auscultating the aortic valve?   ",
+    "Correct Option": "Right second intercostal space",
+    "Option1": "Right second intercostal space",
+    "Option2": "Left second intercostal space",
+    "Option3": "Right fourth intercostal space ",
+    "Option4": "Left fourth intercostal space",
+    "Option5": "Left fifth intercostal space"
+  },
+  {
+    "S.no": 78,
+    "Question": "A 33-year-old sports man complained for the chest pain. Physical examination: apex beat of the heart in VI intercostal space. Where apex beat is displaced to?",
+    "Correct Option": "downward",
+    "Option1": "downward",
+    "Option2": "to the left",
+    "Option3": "normal",
+    "Option4": "to the right",
+    "Option5": "upward"
+  },
+  {
+    "S.no": 79,
+    "Question": "A 22-year-old woman came to medical checkup. Physical examination: doctor auscultated IV intercostal space on left sternal line. Which of the following valves doctor auscultated?",
+    "Correct Option": "tricuspid valve",
+    "Option1": "tricuspid valve",
+    "Option2": "mitral valve",
+    "Option3": "aortic valve",
+    "Option4": "pulmonary valve",
+    "Option5": "additional point for aortic valve"
+  },
+  {
+    "S.no": 80,
+    "Question": "A 25-year-old man came to medical checkup. ECG was recorded. Interpretation: Rhythm sinus, regular. Heart rate – 75 beats per min. Electrical axis is normal.  Which of the following answers demonstrates your conclusion?",
+    "Correct Option": "ECG is normal",
+    "Option1": "ECG is normal",
+    "Option2": "sinus tachycardia",
+    "Option3": "sinus bradycardia",
+    "Option4": "sinus arrhythmia",
+    "Option5": "blockage"
+  },
+  {
+    "S.no": 81,
+    "Question": "A 48-year-old man complained for headache. Physical examination: level of blood pressure - 148/92 mm Hg. Which of the following categories of arterial hypertension it is related to?",
+    "Correct Option": "mild",
+    "Option1": "mild",
+    "Option2": "moderate",
+    "Option3": "severe",
+    "Option4": "isolated",
+    "Option5": "non-isolated"
+  },
+  {
+    "S.no": 82,
+    "Question": "A 35-year-old man came to medical checkup. ECG was recorded. Rhythm sinus, regular. Which of the following demonstrates sinus rhythm?",
+    "Correct Option": "presence of positive P-wave",
+    "Option1": "presence of positive P-wave",
+    "Option2": "presence of negative P-wave",
+    "Option3": "absence of P-wave",
+    "Option4": "presence of positive T-wave",
+    "Option5": "presence of negative T-wave"
+  },
+  {
+    "S.no": 83,
+    "Question": "A 20-year-old man came to medical checkup. Physical examination: sounds of the heart are normal. Which sound we can observe in pathological cases only?",
+    "Correct Option": "S4",
+    "Option1": "S4",
+    "Option2": "S2",
+    "Option3": "S3",
+    "Option4": "S1",
+    "Option5": "S1, S2"
+  },
+  {
+    "S.no": 84,
+    "Question": "A 48-year-old man came to medical checkup. Physical examination: according to Kurlov’s method  doctor percussed the liver of the patient along the median line. Value is normal. Which of the following answers is more correct? ",
+    "Correct Option": "8 cm",
+    "Option1": "8 cm",
+    "Option2": "10 cm",
+    "Option3": "9 cm",
+    "Option4": "11 cm",
+    "Option5": "7 cm"
+  },
+  {
+    "S.no": 85,
+    "Question": "A 32-year-old man came to medical checkup. Physical examination: according to Kurlov’s method doctor percussed the spleen of the patient. Which type of percussion doctor used? ",
+    "Correct Option": "Quiet percussion",
+    "Option1": "Quiet percussion",
+    "Option2": "Quietest percussion",
+    "Option3": "Middle strength percussion",
+    "Option4": "Loud percussion",
+    "Option5": "Loudest percussion"
+  },
+  {
+    "S.no": 86,
+    "Question": "A 34-year-old man came to medical checkup. Physical examination: according to Kurlov’s method doctor percussed the spleen of the patient. Which of the following answers demonstrates normal longitudinal size of spleen? ",
+    "Correct Option": "6-8 cm",
+    "Option1": "6-8 cm",
+    "Option2": "3-4 cm",
+    "Option3": "4-5 cm ",
+    "Option4": "5-6 cm",
+    "Option5": "2-3 cm"
+  },
+  {
+    "S.no": 87,
+    "Question": "A 35-year-old man came to medical checkup. Physical examination: during palpation cecum and appendix are without changes. Which of the following regions of the abdomen doctor checked?",
+    "Correct Option": "Right iliac region",
+    "Option1": "Right iliac region",
+    "Option2": "Left hypochondriac region",
+    "Option3": "Umbilical region",
+    "Option4": "Right hypochondriac region",
+    "Option5": "Left iliac region"
+  },
+  {
+    "S.no": 88,
+    "Question": "A 45-year-old man came to medical checkup. Physical examination: according to Kurlov’s method doctor percussed lower border of the liver along the right midclavicular line. In which of the following directions sound changes on the lower edge?",
+    "Correct Option": "From tympanic to dull sound",
+    "Option1": "From tympanic to dull sound",
+    "Option2": "From dullness to resonant sound",
+    "Option3": "From dullness to tympanic sound",
+    "Option4": "From resonance to dull sound",
+    "Option5": "From relative dullness to absolute dull sound"
+  },
+  {
+    "S.no": 89,
+    "Question": "What parameters determine the viability of a newborn?",
+    "Correct Option": "Gestational age 22 weeks, body weight 500 gram",
+    "Option1": "Gestational age 22 weeks, body weight 500 gram",
+    "Option2": "Gestational age 24 weeks, body weight 500 gram",
+    "Option3": "Gestational age 28 weeks body weight 1500 gram",
+    "Option4": "Gestational age 20 weeks body weight 400 gram",
+    "Option5": "Gestational age 18 weeks body weight 500 gram"
+  },
+  {
+    "S.no": 90,
+    "Question": "The late neonatal period is determined by the timing:",
+    "Correct Option": "since 23 week of gestation till birth",
+    "Option1": "since 23 week of gestation till birth",
+    "Option2": "since 18 week of gestation till birth",
+    "Option3": "since 28 week of gestation till birth",
+    "Option4": "since 18 week of gestation till 28 week",
+    "Option5": "since 28 week of gestation till 32 week"
+  },
+  {
+    "S.no": 91,
+    "Question": "How long is Infant period lasted?",
+    "Correct Option": "365days ",
+    "Option1": "365days ",
+    "Option2": "367days",
+    "Option3": "376days",
+    "Option4": "388days",
+    "Option5": "398days"
+  },
+  {
+    "S.no": 92,
+    "Question": "Pediatrics is a science of ",
+    "Correct Option": "kids disesases ",
+    "Option1": "kids disesases ",
+    "Option2": "animals",
+    "Option3": "adults",
+    "Option4": "plants",
+    "Option5": "insects"
+  },
+  {
+    "S.no": 93,
+    "Question": "The increase in a child&apos;s height in 1 year of life is about:",
+    "Correct Option": "24-25 cm",
+    "Option1": "24-25 cm",
+    "Option2": "10-15 cm",
+    "Option3": "18-20 cm",
+    "Option4": "28-32 cm",
+    "Option5": "34-36 cm"
+  },
+  {
+    "S.no": 94,
+    "Question": "By the age of 12 months, the child&apos;s body length reaches an average of:",
+    "Correct Option": "74-75 cm",
+    "Option1": "74-75 cm",
+    "Option2": "54-58 cm",
+    "Option3": "60-65 cm",
+    "Option4": "80-85 cm",
+    "Option5": "94-100 cm"
+  },
+  {
+    "S.no": 95,
+    "Question": "The average annual increase of body length in children from 3 till 10 years is about:",
+    "Correct Option": "5 cm",
+    "Option1": "5 cm",
+    "Option2": "7 cm",
+    "Option3": "9 cm",
+    "Option4": "2 cm",
+    "Option5": "3cm"
+  },
+  {
+    "S.no": 96,
+    "Question": "What do you use for assesment of  growth?",
+    "Correct Option": "growtth chart",
+    "Option1": "growtth chart",
+    "Option2": "ballard scale ",
+    "Option3": "apgar score",
+    "Option4": "glasgow scale",
+    "Option5": "pain scale"
+  },
+  {
+    "S.no": 97,
+    "Question": "What do you use for measurement of the height in infants ?",
+    "Correct Option": "infantometer",
+    "Option1": "infantometer",
+    "Option2": "electronic scale",
+    "Option3": "stadiometer",
+    "Option4": "cm lenth",
+    "Option5": "finger scale"
+  },
+  {
+    "S.no": 98,
+    "Question": "What do use for mesurement of the height in 5years old baby? ",
+    "Correct Option": "stadiometer",
+    "Option1": "stadiometer",
+    "Option2": "cm lenth",
+    "Option3": "finger scale",
+    "Option4": "infantometer",
+    "Option5": "electronic scale"
+  },
+  {
+    "S.no": 99,
+    "Question": "What is the name of study of the period child intrauterine development?",
+    "Correct Option": "Prenatal history",
+    "Option1": "Prenatal history",
+    "Option2": "Postnatal history",
+    "Option3": "Perinatal history",
+    "Option4": "Natal history",
+    "Option5": "Infant history"
+  },
+  {
+    "S.no": 100,
+    "Question": "A child born at 38-40 weeks of gestation is called as",
+    "Correct Option": "Term baby",
+    "Option1": "Term baby",
+    "Option2": "Preterm baby",
+    "Option3": "Postterm baby",
+    "Option4": "Undeterm baby",
+    "Option5": "Fetus"
+  },
+  {
+    "S.no": 101,
+    "Question": "At what age does a child have his first teeth?",
+    "Correct Option": "5-6 months",
+    "Option1": "5-6 months",
+    "Option2": "3-4 months",
+    "Option3": "1,5 year",
+    "Option4": "1 year",
+    "Option5": "8-9 months"
+  },
+  {
+    "S.no": 102,
+    "Question": "What are the age parameters of the early childhood period, which is often called to as toddlerhood?",
+    "Correct Option": "1-3 years",
+    "Option1": "1-3 years",
+    "Option2": "2-5 years",
+    "Option3": "8-10 months",
+    "Option4": "3-5 years",
+    "Option5": "12-24 months"
+  },
+  {
+    "S.no": 103,
+    "Question": "The preschool period, typically spanning from ages",
+    "Correct Option": "3 to 6 years",
+    "Option1": "3 to 6 years",
+    "Option2": "1 to 7 years",
+    "Option3": "2 to 5 years",
+    "Option4": "6 to 10 years",
+    "Option5": "18-48 months"
+  },
+  {
+    "S.no": 104,
+    "Question": "To indicate a growth delay or a decrease in potential growth a Height/length-for-age indicator shows below the:",
+    "Correct Option": "5th percentile",
+    "Option1": "5th percentile",
+    "Option2": "7th percentile",
+    "Option3": "10th percentile",
+    "Option4": "15th percentile",
+    "Option5": "25th percentile"
+  },
+  {
+    "S.no": 105,
+    "Question": "To indicate an excessive growth a Height/length-for-age indicator shows above the:",
+    "Correct Option": "95th percentile",
+    "Option1": "95th percentile",
+    "Option2": "85th percentile",
+    "Option3": "75th percentile",
+    "Option4": "65th percentile",
+    "Option5": "55th percentile"
+  },
+  {
+    "S.no": 106,
+    "Question": "What is the age for todler period",
+    "Correct Option": "3 years",
+    "Option1": "3 years",
+    "Option2": "5 years",
+    "Option3": "7 years",
+    "Option4": "12 years",
+    "Option5": "18 years"
+  },
+  {
+    "S.no": 107,
+    "Question": "Primary puberty age for boys is :",
+    "Correct Option": "12-14 years",
+    "Option1": "12-14 years",
+    "Option2": "16-18 years",
+    "Option3": "20-22 years",
+    "Option4": "25-27 years",
+    "Option5": "30-35 years"
+  },
+  {
+    "S.no": 108,
+    "Question": "Primary puberty age for girls is :",
+    "Correct Option": "9-11 years",
+    "Option1": "9-11 years",
+    "Option2": "16-18 years",
+    "Option3": "20-22 years",
+    "Option4": "25-27 years",
+    "Option5": "30-35 years"
+  },
+  {
+    "S.no": 109,
+    "Question": "At what age the baby has double weight gain? ",
+    "Correct Option": "6 months ",
+    "Option1": "6 months ",
+    "Option2": "8 months",
+    "Option3": "12 months",
+    "Option4": "18 months",
+    "Option5": "24 months"
+  },
+  {
+    "S.no": 110,
+    "Question": "At what age the baby has tripple weight gain? ",
+    "Correct Option": "12 months",
+    "Option1": "12 months",
+    "Option2": "18 months",
+    "Option3": "24 months",
+    "Option4": "36 months",
+    "Option5": "48 months"
+  },
+  {
+    "S.no": 111,
+    "Question": "How often do you monitor the weight of the healthy  child till 1 year? ",
+    "Correct Option": "every month",
+    "Option1": "every month",
+    "Option2": "every week",
+    "Option3": "every year",
+    "Option4": "ones two week",
+    "Option5": "daily"
+  },
+  {
+    "S.no": 112,
+    "Question": "How often do you monitor the weight of the mulnurished infant in the hospital? ",
+    "Correct Option": "daily",
+    "Option1": "daily",
+    "Option2": "every week",
+    "Option3": "every year",
+    "Option4": "ones two week",
+    "Option5": "ones a year"
+  },
+  {
+    "S.no": 113,
+    "Question": "At birth, the head circumference of a child with microcephaly, as a rule, does not exceed:",
+    "Correct Option": "25-27 cm",
+    "Option1": "25-27 cm",
+    "Option2": "30-32 cm",
+    "Option3": "35-37 cm",
+    "Option4": "37-39 cm",
+    "Option5": "41-42 cm"
+  },
+  {
+    "S.no": 114,
+    "Question": "The chest circumference of a healthy newborn is usually 1-2 cm smaller than the head circumference and amounts:",
+    "Correct Option": "32-34 cm",
+    "Option1": "32-34 cm",
+    "Option2": "36-37 cm.",
+    "Option3": "37-39 cm",
+    "Option4": "28-30 cm",
+    "Option5": "26-28 cm"
+  },
+  {
+    "S.no": 115,
+    "Question": "A description of variations in the shape of individual body parts is called as:",
+    "Correct Option": "Somatoscopy",
+    "Option1": "Somatoscopy",
+    "Option2": "Somatometry",
+    "Option3": "Antropometry",
+    "Option4": "Osteometry",
+    "Option5": "Physiometry"
+  },
+  {
+    "S.no": 116,
+    "Question": "A measurement of the human body and its parts is called as:",
+    "Correct Option": "Somatometry",
+    "Option1": "Somatometry",
+    "Option2": "Somatoscopy",
+    "Option3": "Antropometry",
+    "Option4": "Osteometry",
+    "Option5": "Physiometry"
+  },
+  {
+    "S.no": 117,
+    "Question": "The newborn has physiological",
+    "Correct Option": "hypertension of the flexor muscles",
+    "Option1": "hypertension of the flexor muscles",
+    "Option2": "hypotension of the flexor muscles",
+    "Option3": "hypertension of the extensor muscles",
+    "Option4": "muscles normotonic",
+    "Option5": "hypotension of flexor muscles and hypertension of extensor muscles"
+  },
+  {
+    "S.no": 118,
+    "Question": "A mother reports sore nipples during breastfeeding. Examination shows cracked nipples but no signs of infection. What is the most likely cause?",
+    "Correct Option": "Poor latch or incorrect positioning",
+    "Option1": "Poor latch or incorrect positioning",
+    "Option2": "The baby feeds too frequently",
+    "Option3": "Maternal dehydration",
+    "Option4": "Too much milk production",
+    "Option5": "The baby is allergic to breast milk"
+  },
+  {
+    "S.no": 119,
+    "Question": "A healthy 2-month-old infant is exclusively breastfed. The mother asks if the baby needs water during hot weather. What is the correct advice?",
+    "Correct Option": "No additional water is needed",
+    "Option1": "No additional water is needed",
+    "Option2": "Replace one feed with fruit juice",
+    "Option3": "Give sugar water to prevent dehydration",
+    "Option4": "Give boiled water after every feed",
+    "Option5": "Only give water if the baby cries frequently"
+  },
+  {
+    "S.no": 120,
+    "Question": "A 1-week-old infant is breastfeeding, but the mother feels breasts are still full after feeding and the baby seems unsatisfied. What is the best first step?",
+    "Correct Option": "Check the baby's attachment and positioning",
+    "Option1": "Check the baby's attachment and positioning",
+    "Option2": "Decrease feeding frequency",
+    "Option3": "Give pacifier between feeds",
+    "Option4": "Wait longer between feeds",
+    "Option5": "Stop breastfeeding and switch to bottle feeding"
+  },
+  {
+    "S.no": 121,
+    "Question": "A 4-month-old exclusively breastfed infant has normal growth and development. The grandmother insists to start complementary feeding. What should the healthcare worker explain?",
+    "Correct Option": "Exclusive breastfeeding is recommended up to 6 months",
+    "Option1": "Exclusive breastfeeding is recommended up to 6 months",
+    "Option2": "Water and juices can be started at 3 months",
+    "Option3": "Only fruit puree is allowed before 6 months",
+    "Option4": "Start cereals now to improve sleep",
+    "Option5": "Complementary foods should begin at 4 months"
+  },
+  {
+    "S.no": 122,
+    "Question": "A mother is returning to work when her baby is 5 months old. She wants to continue breastfeeding. Which advice helps her maintain lactation?",
+    "Correct Option": "Express and store breast milk for use during work hours",
+    "Option1": "Express and store breast milk for use during work hours",
+    "Option2": "Give cow’s milk during the day",
+    "Option3": "Reduce night feeding gradually",
+    "Option4": "Skip feeds during work time",
+    "Option5": "Stop breastfeeding once daily"
+  },
+  {
+    "S.no": 123,
+    "Question": "A breastfeeding mother develops mastitis with mild fever and pain in one breast. What should she be advised?",
+    "Correct Option": "Continue breastfeeding and apply warm compresses",
+    "Option1": "Continue breastfeeding and apply warm compresses",
+    "Option2": "Express milk only and discard it",
+    "Option3": "Apply ice packs and avoid touching the breast",
+    "Option4": "Stop feeding from affected breast only",
+    "Option5": "Stop breastfeeding completely"
+  },
+  {
+    "S.no": 124,
+    "Question": "A newborn is having difficulty latching. Examination reveals tongue-tie (ankyloglossia). What is the best explanation for the mother?",
+    "Correct Option": "This may interfere with breastfeeding due to poor latch",
+    "Option1": "This may interfere with breastfeeding due to poor latch",
+    "Option2": "The baby will outgrow it soon",
+    "Option3": "It is unrelated to feeding",
+    "Option4": "Breastfeeding should be stopped immediately",
+    "Option5": "Tongue-tie improves milk flow"
+  },
+  {
+    "S.no": 125,
+    "Question": "Children in this age range experience substantial advancements in their ability to learn, communicate, and interact with others. At what childhood period he can be referred to?",
+    "Correct Option": "Preschool period",
+    "Option1": "Preschool period",
+    "Option2": "Early childhood period",
+    "Option3": "School period",
+    "Option4": "Childhood",
+    "Option5": "Adolescence"
+  },
+  {
+    "S.no": 126,
+    "Question": "At what age does a child have all his \"milk\" teeth?",
+    "Correct Option": "2,5 year",
+    "Option1": "2,5 year",
+    "Option2": "1,5 year",
+    "Option3": "4 year",
+    "Option4": "3,5 year",
+    "Option5": "8-10 months"
+  },
+  {
+    "S.no": 127,
+    "Question": "Baby has weight -6500, height- 65 cm . Which age of the baby?",
+    "Correct Option": "6 months ",
+    "Option1": "6 months ",
+    "Option2": "9 months",
+    "Option3": "12 months",
+    "Option4": "18 months",
+    "Option5": "24 months"
+  },
+  {
+    "S.no": 128,
+    "Question": "Baby 3 years old, his weight - 15 kg. Asses the baby.",
+    "Correct Option": "obesity",
+    "Option1": "obesity",
+    "Option2": "malnutrtion",
+    "Option3": "underweight",
+    "Option4": "hypostature",
+    "Option5": "normal"
+  },
+  {
+    "S.no": 129,
+    "Question": "Baby 5 years old , her weight is 13 kg . Asses the baby.",
+    "Correct Option": "underweight",
+    "Option1": "underweight",
+    "Option2": "obesity",
+    "Option3": "normal",
+    "Option4": "hypostature",
+    "Option5": "hyperstature"
+  },
+  {
+    "S.no": 130,
+    "Question": "A child has a height of 165 cm and a weight of 35 kg. His BMI is 12.9. To evaluate child&apos;s development using the Z-score:",
+    "Correct Option": "equal \"-2\"",
+    "Option1": "equal \"-2\"",
+    "Option2": "equal \"+2\"",
+    "Option3": "equal \"0\"",
+    "Option4": "equal \"-1\"",
+    "Option5": "equal \"+2\""
+  },
+  {
+    "S.no": 131,
+    "Question": "A girl has a height of 116 cm and a weight of 28 kg. His BMI is 20.8. To evaluate child&apos;s development using the Z-score:",
+    "Correct Option": "equal \"0\"",
+    "Option1": "equal \"0\"",
+    "Option2": "equal \"+2\"",
+    "Option3": "equal \"-2\"",
+    "Option4": "equal \"+1\"",
+    "Option5": "equal \"-1\""
+  },
+  {
+    "S.no": 132,
+    "Question": "Mother has bacterial mastitis which step of management is recommended? ",
+    "Correct Option": "give antibiotics",
+    "Option1": "give antibiotics",
+    "Option2": "give fluid",
+    "Option3": "give dexamethasone",
+    "Option4": "give paracetamol",
+    "Option5": "give aspirine"
+  },
+  {
+    "S.no": 133,
+    "Question": "Mother has viral hepatitis which management is recommended for baby if mother was treated? ",
+    "Correct Option": "continue to breasrfeed",
+    "Option1": "continue to breasrfeed",
+    "Option2": "avoid breastfeeding",
+    "Option3": "start complementary feeding",
+    "Option4": "give cows milk",
+    "Option5": "give drugs"
+  },
+  {
+    "S.no": 134,
+    "Question": "Mother has HIV but she has using antiretroviral therapy. What manangement is recommended?",
+    "Correct Option": "give formula milk",
+    "Option1": "give formula milk",
+    "Option2": "continue breastfeeding",
+    "Option3": "start complementary feeding",
+    "Option4": "give cows milk",
+    "Option5": "give drugs"
+  },
+  {
+    "S.no": 135,
+    "Question": "Doctor prescribe to mother ampicilline for 5 days. Which management is recommended?",
+    "Correct Option": "continue to breasrfeed",
+    "Option1": "continue to breasrfeed",
+    "Option2": "avoid breastfeeding",
+    "Option3": "start complementary feeding",
+    "Option4": "give cows milk",
+    "Option5": "give drugs"
+  },
+  {
+    "S.no": 136,
+    "Question": "A 6-month-old infant is given complementary foods, but the mother stopped breastfeeding. What is the best advice?",
+    "Correct Option": "Feed only solid food without fluids",
+    "Option1": "Feed only solid food without fluids",
+    "Option2": "No need for breast milk after 6 months",
+    "Option3": "Give only cow’s milk",
+    "Option4": "Delay feeding until 8 months",
+    "Option5": "Resume breastfeeding if possible"
+  },
+  {
+    "S.no": 137,
+    "Question": "A 7-month-old infant is underweight. The mother feeds only plain rice porridge and some fruit puree. What should be your main advice to improve the child’s growth?",
+    "Correct Option": "Add oil and mashed beans to porridge",
+    "Option1": "Add oil and mashed beans to porridge",
+    "Option2": "Increase fruit puree",
+    "Option3": "Give only breast milk",
+    "Option4": "Delay complementary foods",
+    "Option5": "Give only soup"
+  },
+  {
+    "S.no": 138,
+    "Question": "What kind of gastrointestinal disorder can trigger the early onset of artificial nutrition in an infant? ",
+    "Correct Option": "Allergic enterocolitis",
+    "Option1": "Allergic enterocolitis",
+    "Option2": "Gastroesophageal reflux",
+    "Option3": "Pyloric stenosis",
+    "Option4": "Belching",
+    "Option5": "Constipation"
+  },
+  {
+    "S.no": 139,
+    "Question": "By neonatal screening test fenilketonuria was found. Which management is recommended?",
+    "Correct Option": "avoid protein",
+    "Option1": "avoid protein",
+    "Option2": "give protein",
+    "Option3": "give supplements",
+    "Option4": "avoid salt",
+    "Option5": "give fats"
+  },
+  {
+    "S.no": 140,
+    "Question": "What kind of diet should be used in a child with atopic dermatitis?",
+    "Correct Option": "Hypoallergenic Infant Formula",
+    "Option1": "Hypoallergenic Infant Formula",
+    "Option2": "Gluten-free Infant formula",
+    "Option3": "Lactose-Free Infant Formula",
+    "Option4": "Soy-Based Infant Formula",
+    "Option5": "Partially fermented food"
+  },
+  {
+    "S.no": 141,
+    "Question": "Who was the predecessor of D. Lister in obstetrics on the use of asepsis and antiseptics?",
+    "Correct Option": "F.I. Zemmelweis",
+    "Option1": "F.I. Zemmelweis",
+    "Option2": "L. Auenbrugger",
+    "Option3": "J.N. Korvisar",
+    "Option4": "F.I. Inozemtsev",
+    "Option5": "A.V. Sechenov"
+  },
+  {
+    "S.no": 142,
+    "Question": "Who belongs the discovery of three blood groups to?",
+    "Correct Option": "K. Landsteiner",
+    "Option1": "K. Landsteiner",
+    "Option2": "J.Jansky",
+    "Option3": "A. Decastello",
+    "Option4": "A. Sturli",
+    "Option5": "I. Hagen-Thorn"
+  },
+  {
+    "S.no": 143,
+    "Question": "Who belongs the discovery of the laws of blood circulation to?",
+    "Correct Option": "U. Garvey",
+    "Option1": "U. Garvey",
+    "Option2": "D. Genter",
+    "Option3": "L. Pasteur",
+    "Option4": "R. Iering",
+    "Option5": "S. Resch"
+  },
+  {
+    "S.no": 144,
+    "Question": "Who first proposed to disinfect the hands of medical personnel before medical manipulations?",
+    "Correct Option": "I. Zemmelweis",
+    "Option1": "I. Zemmelweis",
+    "Option2": "N.I. Pirogov",
+    "Option3": "J. Lister",
+    "Option4": "I.I. Janelidze",
+    "Option5": "P.I. Dyakonov"
+  },
+  {
+    "S.no": 145,
+    "Question": "What is the exogenous pathway of infection into the wound?",
+    "Correct Option": "the external environment",
+    "Option1": "the external environment",
+    "Option2": "teeth destroyed by caries",
+    "Option3": "inflamed tonsils",
+    "Option4": "affected kidneys",
+    "Option5": "lymphogenic"
+  },
+  {
+    "S.no": 146,
+    "Question": "Which organisms are still alive after low-level disinfection?",
+    "Correct Option": "Mycobacterium",
+    "Option1": "Mycobacterium",
+    "Option2": "Hepatitis virus",
+    "Option3": "Fungi",
+    "Option4": "vegetative forms of bacteria",
+    "Option5": "Epstein-barr virus"
+  },
+  {
+    "S.no": 147,
+    "Question": "What are usually metal instruments in the surgical department sterilized by?",
+    "Correct Option": "ultrasound",
+    "Option1": "ultrasound",
+    "Option2": "autoclaving",
+    "Option3": "hot air",
+    "Option4": "chemical method",
+    "Option5": "firing"
+  },
+  {
+    "S.no": 148,
+    "Question": "What are included for direct methods of sterility control?",
+    "Correct Option": "seeding from items after sterilization",
+    "Option1": "seeding from items after sterilization",
+    "Option2": "temperature control during sterilization",
+    "Option3": "pressure control during sterilization",
+    "Option4": "using special indicator strips",
+    "Option5": "control of temperature, pressure and sterilization time"
+  },
+  {
+    "S.no": 149,
+    "Question": "Which methods are included for the physical sterilization?",
+    "Correct Option": "hot air and boiling",
+    "Option1": "hot air and boiling",
+    "Option2": "plasmic and ultrasonic",
+    "Option3": "burning and plasmic",
+    "Option4": "infrared and boiling",
+    "Option5": "ultrasonic and radiation"
+  },
+  {
+    "S.no": 150,
+    "Question": "Which method is used in chemical sterilization?",
+    "Correct Option": "ethylene oxide",
+    "Option1": "ethylene oxide",
+    "Option2": "chloramine",
+    "Option3": "sulema",
+    "Option4": "hydrogen peroxide 3%",
+    "Option5": "sodium bicarbonate"
+  },
+  {
+    "S.no": 151,
+    "Question": "Who first introduced the use of gloves in surgical practice?",
+    "Correct Option": "U. halsted and O. Tsege-Manteuffel",
+    "Option1": "U. halsted and O. Tsege-Manteuffel",
+    "Option2": "N.I. Pirogov and I.V. Buyalsky",
+    "Option3": "S.I. Spasokukotsky and I.G. Kochergin",
+    "Option4": "I. Zemmelweis and K. Shimmelbush",
+    "Option5": "N.V. Sklifosovsky and F.I. Inozemtsev"
+  },
+  {
+    "S.no": 152,
+    "Question": "Who was first discovered the Rh factor in 1940 by?",
+    "Correct Option": "K. Landsteiner and A. Wiener",
+    "Option1": "K. Landsteiner and A. Wiener",
+    "Option2": "G. Fischer",
+    "Option3": "V.N. Shamov and S.S. Yudin",
+    "Option4": "Ya. Yansky and U.L. Moss",
+    "Option5": "D. Hirfeld"
+  },
+  {
+    "S.no": 153,
+    "Question": "Who were the representatives of the empirical development of surgery?",
+    "Correct Option": "A. Pare, Paracelsus",
+    "Option1": "A. Pare, Paracelsus",
+    "Option2": "U. Garvey, A. Leeuwenhoek",
+    "Option3": "N.I. Pirogov, I.V. Buyalsky",
+    "Option4": "J.D. Larrey< E. Bergman",
+    "Option5": "I.F. Bush, T. Billrot"
+  },
+  {
+    "S.no": 154,
+    "Question": "The second half of the XIX century in the development of the surgical specialty is a period:",
+    "Correct Option": "great discoveries",
+    "Option1": "great discoveries",
+    "Option2": "empirical",
+    "Option3": "anatomical and morphological",
+    "Option4": "physiological and biological",
+    "Option5": "reconstructive and plastic surgery"
+  },
+  {
+    "S.no": 155,
+    "Question": "What occurs in a positive azopyram test?",
+    "Correct Option": "pink-lilac staining",
+    "Option1": "pink-lilac staining",
+    "Option2": "blue-purple staining",
+    "Option3": "bright purple staining",
+    "Option4": "yellow-green staining",
+    "Option5": "purple-red staining"
+  },
+  {
+    "S.no": 156,
+    "Question": "Sterilized items in a non-combined packaging bag remain sterile for:",
+    "Correct Option": "3 days",
+    "Option1": "3 days",
+    "Option2": "2 days",
+    "Option3": "1 day",
+    "Option4": "5 days",
+    "Option5": "7 days"
+  },
+  {
+    "S.no": 157,
+    "Question": "Disposable bags for the collection of CLASS B waste must be colored:",
+    "Correct Option": "yellow",
+    "Option1": "yellow",
+    "Option2": "red",
+    "Option3": "white",
+    "Option4": "green",
+    "Option5": "blue"
+  },
+  {
+    "S.no": 158,
+    "Question": "After pre-sterilization cleaning, water is used to rinse the instruments:",
+    "Correct Option": "flowing",
+    "Option1": "flowing",
+    "Option2": "filtered",
+    "Option3": "boiled",
+    "Option4": "distilled",
+    "Option5": "twice distilled"
+  },
+  {
+    "S.no": 159,
+    "Question": "A solution combining disinfection and pre-sterilization cleaning is called:",
+    "Correct Option": "2% vircon",
+    "Option1": "2% vircon",
+    "Option2": "0,5% chlorhexidine",
+    "Option3": "6% hydrogen peroxide",
+    "Option4": "3% hydrogen peroxide",
+    "Option5": "3% chloramine"
+  },
+  {
+    "S.no": 160,
+    "Question": "What kind of solution is used for cold sterilization of dental mirrors?",
+    "Correct Option": "6% hydrogen peroxide solution",
+    "Option1": "6% hydrogen peroxide solution",
+    "Option2": "45% ethyl alcohol",
+    "Option3": "0,5% chloramine solution",
+    "Option4": "1% hydrogen peroxide solution",
+    "Option5": "75% methyl alcohol"
+  },
+  {
+    "S.no": 161,
+    "Question": "After pre-sterilization cleaning, water is used to rinse the instruments:",
+    "Correct Option": "flowing",
+    "Option1": "flowing",
+    "Option2": "filtered",
+    "Option3": "boiled",
+    "Option4": "distilled",
+    "Option5": "twice distilled"
+  },
+  {
+    "S.no": 162,
+    "Question": "A solution combining disinfection and pre-sterilization cleaning is called:",
+    "Correct Option": "2% vircon",
+    "Option1": "2% vircon",
+    "Option2": "0,5% chlorhexidine",
+    "Option3": "6% hydrogen peroxide",
+    "Option4": "3% hydrogen peroxide",
+    "Option5": "3% chloramine"
+  },
+  {
+    "S.no": 163,
+    "Question": "What kind of solution is used for cold sterilization of dental mirrors?",
+    "Correct Option": "6% hydrogen peroxide solution",
+    "Option1": "6% hydrogen peroxide solution",
+    "Option2": "45% ethyl alcohol",
+    "Option3": "0,5% chloramine solution",
+    "Option4": "1% hydrogen peroxide solution",
+    "Option5": "75% methyl alcohol"
+  },
+  {
+    "S.no": 164,
+    "Question": "The divergent turtle bandage on the knee joint begins with the application of:",
+    "Correct Option": "circular rounds through the joint",
+    "Option1": "circular rounds through the joint",
+    "Option2": "creeping bandage on the shin",
+    "Option3": "spiral bandage on the hip",
+    "Option4": "circular rounds above the knee joint",
+    "Option5": "circular rounds below the knee joint"
+  },
+  {
+    "S.no": 165,
+    "Question": "The group of hemodynamic blood substitutes includes:",
+    "Correct Option": "polydesis",
+    "Option1": "polydesis",
+    "Option2": "albumin",
+    "Option3": "polyglucine",
+    "Option4": "protein",
+    "Option5": "globulin"
+  },
+  {
+    "S.no": 166,
+    "Question": "Which one of the following is a hard bandage?",
+    "Correct Option": "gypsum",
+    "Option1": "gypsum",
+    "Option2": "glue",
+    "Option3": "adhesive tape",
+    "Option4": "colloidal",
+    "Option5": "occlusive"
+  },
+  {
+    "S.no": 167,
+    "Question": "How should the immobilization be carried out in case of a pelvic fracture?",
+    "Correct Option": "on the shield in the \"frog\" position",
+    "Option1": "on the shield in the \"frog\" position",
+    "Option2": "on the shield, necessarily on the stomach",
+    "Option3": "with Kramer tires",
+    "Option4": "Dieterich's tires",
+    "Option5": "using a circular pelvic compression bandage"
+  },
+  {
+    "S.no": 168,
+    "Question": "An invasive examination method implies:",
+    "Correct Option": "a method in which the integrity of the integumentary tissues is violated and, accordingly, there is a possibility of complications in the form of bleeding, surgical infection, damage to internal organs",
+    "Option1": "a method in which the integrity of the integumentary tissues is violated and, accordingly, there is a possibility of complications in the form of bleeding, surgical infection, damage to internal organs",
+    "Option2": "a method that is safe for the patient",
+    "Option3": "the method associated with the risk of infection of the doctor as a result of his contact with the patient",
+    "Option4": "the method associated with the risk of the doctor receiving any harm as a result of contact with the patient",
+    "Option5": "a method that is safe for both the patient and the doctor"
+  },
+  {
+    "S.no": 169,
+    "Question": "The main difference between a surgical medical history and therapeutic in:",
+    "Correct Option": "the presence of the section \"local status\"",
+    "Option1": "the presence of the section \"local status\"",
+    "Option2": "a shorter and more specific statement of complaints",
+    "Option3": "setting the time of the onset of the disease to the minute",
+    "Option4": "a more detailed description of the musculoskeletal system",
+    "Option5": "mandatory entry into the medical history of information about previously performed surgical interventions to the patient"
+  },
+  {
+    "S.no": 170,
+    "Question": "The sequence of examination of the patient os as follows:",
+    "Correct Option": "examination, palpation, percussion, auscultation",
+    "Option1": "examination, palpation, percussion, auscultation",
+    "Option2": "auscultation, percussion, palpation, examination",
+    "Option3": "examination, percussion, palpation, auscultation",
+    "Option4": "palpation, examination, percussion, auscultation",
+    "Option5": null
+  },
+  {
+    "S.no": 171,
+    "Question": "Blood in (III) groups can be injected to individuals:",
+    "Correct Option": "with blood groups II and III",
+    "Option1": "with blood groups II and III",
+    "Option2": "only with blood type III",
+    "Option3": "with any blood type",
+    "Option4": "only with blood groups III and IV",
+    "Option5": "only with blood type II"
+  },
+  {
+    "S.no": 172,
+    "Question": "The group of hemodynamic blood substitutes includes:",
+    "Correct Option": "polydesis",
+    "Option1": "polydesis",
+    "Option2": "albumin",
+    "Option3": "polyglucine",
+    "Option4": "protein",
+    "Option5": "globulin"
+  },
+  {
+    "S.no": 173,
+    "Question": "To conduct a biological test, enter:",
+    "Correct Option": "three times 25 ml of blood",
+    "Option1": "three times 25 ml of blood",
+    "Option2": "25 ml of blood once and monitor the patient's condition for 5 minutes",
+    "Option3": "three times 10 ml of blood with an interval of 3 minutes, watching the patient",
+    "Option4": "two times 10 ml of blood with an interval of 3 minutes, watching the patient",
+    "Option5": "25 ml of blood, monitor the patient's condition for 5 minutes"
+  },
+  {
+    "S.no": 174,
+    "Question": "On the first day after a properly performed hemotransfusion, the following complication occurs more often:",
+    "Correct Option": "pyrogenic reactions",
+    "Option1": "pyrogenic reactions",
+    "Option2": "thromboembolism",
+    "Option3": "acute dilation of the heart",
+    "Option4": "acute renal failure",
+    "Option5": "acute cerebrovascular"
+  },
+  {
+    "S.no": 175,
+    "Question": "The blood type during the transfusion:",
+    "Correct Option": "checked before each blood transfusion",
+    "Option1": "checked before each blood transfusion",
+    "Option2": "checked before the first blood transfusion",
+    "Option3": "it is not checked, there is enough data in the passport",
+    "Option4": "it is not checked, there is enough data in the medical history",
+    "Option5": "it is not checked, there is enough anamnesis data"
+  },
+  {
+    "S.no": 176,
+    "Question": "Hemotransfusion and obstetric anamnesis before the blood transfusion can:",
+    "Correct Option": "prevent possible hemotransfusion complications",
+    "Option1": "prevent possible hemotransfusion complications",
+    "Option2": "urgently pick up onated blood",
+    "Option3": "determine the Rh affiliation and blood type of the patient",
+    "Option4": "identify hereditary diseases",
+    "Option5": "make a medical history"
+  },
+  {
+    "S.no": 177,
+    "Question": "The purulent wound was drained with a swab with a hypertonic solution of table salt. What kind of antiseptic is used?",
+    "Correct Option": "physical",
+    "Option1": "physical",
+    "Option2": "chemical",
+    "Option3": "biological",
+    "Option4": "mechanical",
+    "Option5": "mixed"
+  },
+  {
+    "S.no": 178,
+    "Question": "Optical instruments in the surgical department are usually sterilized by:",
+    "Correct Option": "chemical method",
+    "Option1": "chemical method",
+    "Option2": "plasmic method",
+    "Option3": "infrared method",
+    "Option4": "radiation method",
+    "Option5": "formaldehyde method"
+  },
+  {
+    "S.no": 179,
+    "Question": "Checking for the presence of detergent residues is carried out using:",
+    "Correct Option": "phenolphthalein",
+    "Option1": "phenolphthalein",
+    "Option2": "benzidine",
+    "Option3": "azopyram",
+    "Option4": "formaldehyde",
+    "Option5": "amidopyrin"
+  },
+  {
+    "S.no": 180,
+    "Question": "Sterilization mode of endoscopic equipment is carried out by scheme:",
+    "Correct Option": "in a 6% solution of hydrogen peroxide 360 min",
+    "Option1": "in a 6% solution of hydrogen peroxide 360 min",
+    "Option2": "in a 3% chloramine solution for 30 min",
+    "Option3": "in a 10% solution of hydrogen peroxide for 60 min",
+    "Option4": "in 70degrees of alcohol for 10 min",
+    "Option5": "in 96 degrees of alcohol for 10 min"
+  },
+  {
+    "S.no": 181,
+    "Question": "Duration of disinfection by boiling in distilled water is:",
+    "Correct Option": "30 min",
+    "Option1": "30 min",
+    "Option2": "20 min",
+    "Option3": "15 min",
+    "Option4": "45 min",
+    "Option5": "60 min"
+  },
+  {
+    "S.no": 182,
+    "Question": "Select from the following measures of exposure to microbes those that relate to physical antiseptics:",
+    "Correct Option": "application of a gauze swab with hypertonic sodium chloride solution, laser wound treatment, vacuum wound treatment",
+    "Option1": "application of a gauze swab with hypertonic sodium chloride solution, laser wound treatment, vacuum wound treatment",
+    "Option2": "the use of antibiotics, chymotrypsin",
+    "Option3": "exposure to sunlight, plasma transfusion",
+    "Option4": "the use of serums and toxoids, washing the wound with a solution of hydrogen peroxide",
+    "Option5": "excision of the edges and bottom of the wound, stopping bleeding, removal of foreign bodies, suturing"
+  },
+  {
+    "S.no": 183,
+    "Question": "The immobilization of a clavicle fracture can be carried out by:",
+    "Correct Option": "A Dezo bandage",
+    "Option1": "A Dezo bandage",
+    "Option2": "a Velpo bandage",
+    "Option3": "a Dieterich's tire",
+    "Option4": "a pneumatic tire",
+    "Option5": "a vacuum tire"
+  },
+  {
+    "S.no": 184,
+    "Question": "To immobilize the cervical spine, it is used:",
+    "Correct Option": "Kramer's splint",
+    "Option1": "Kramer's splint",
+    "Option2": "\"bridle\" bandage",
+    "Option3": "splint according to the type of Elansky",
+    "Option4": "position on the shield with bending of the head",
+    "Option5": "position on the shield with head extension"
+  },
+  {
+    "S.no": 185,
+    "Question": "In case of a fracture of the collarbone, a bandage is applied:",
+    "Correct Option": "Dezo",
+    "Option1": "Dezo",
+    "Option2": "circular",
+    "Option3": "spiral",
+    "Option4": "spikelike",
+    "Option5": "cruciform"
+  },
+  {
+    "S.no": 186,
+    "Question": "If the entire back surface of the wrist is damaged, a bandage is convenient:",
+    "Correct Option": "\"mitten\" bandage",
+    "Option1": "\"mitten\" bandage",
+    "Option2": "\"glove\" bandage",
+    "Option3": "cruciform ",
+    "Option4": "spiral",
+    "Option5": "circular "
+  },
+  {
+    "S.no": 187,
+    "Question": "When applying a bandage to the right eye, your actions:",
+    "Correct Option": "the beginning of the bandage is in the left hand, the head is in the right ",
+    "Option1": "the beginning of the bandage is in the left hand, the head is in the right ",
+    "Option2": "the beginning of the bandage is in the right hand, the head is in the left",
+    "Option3": "two bandages should be used",
+    "Option4": "a double-headed bandage should be used",
+    "Option5": "non-bandage bandages should be used"
+  },
+  {
+    "S.no": 188,
+    "Question": "In case of intestinal bleeding, it is necessary to:",
+    "Correct Option": "provide the patient with complete rest",
+    "Option1": "provide the patient with complete rest",
+    "Option2": "give any laxative",
+    "Option3": "put a cleasing enema",
+    "Option4": "feed the patient",
+    "Option5": "wake him up"
+  },
+  {
+    "S.no": 189,
+    "Question": "In case of hemoptysis, it is necessary to put the patient down. Where should you put the hot water bottle to relieve his condition?",
+    "Correct Option": "to the legs",
+    "Option1": "to the legs",
+    "Option2": "on the chest",
+    "Option3": "on the shoulder blades",
+    "Option4": "under the back",
+    "Option5": "to the head"
+  },
+  {
+    "S.no": 190,
+    "Question": "Indicate the early symptoms of complications caused by transfusion of incompatible blood:",
+    "Correct Option": "feeling of heat, pain in the lower back, abdomen, behind the sternum",
+    "Option1": "feeling of heat, pain in the lower back, abdomen, behind the sternum",
+    "Option2": "hypothermia, apathy",
+    "Option3": "anuria, hemoglobinuria",
+    "Option4": "anisocoria, bradycardia",
+    "Option5": "bradypnea"
+  },
+  {
+    "S.no": 191,
+    "Question": "What kind of individual compatibility test is carried out during plasma transfusion?",
+    "Correct Option": "biological test",
+    "Option1": "biological test",
+    "Option2": "group compatibility",
+    "Option3": "Rh ccompatibility",
+    "Option4": "all of the above",
+    "Option5": "there are no samples"
+  },
+  {
+    "S.no": 192,
+    "Question": "What complications can occur during transfusion of blood substitutes?",
+    "Correct Option": "all of the above reactions",
+    "Option1": "all of the above reactions",
+    "Option2": "allergic reactions",
+    "Option3": "pyrogenic reactions",
+    "Option4": "toxic reactions",
+    "Option5": "thromboembolism"
+  },
+  {
+    "S.no": 193,
+    "Question": "Which substance is typically used in contrast radiography of the gastrointestinal tract?",
+    "Correct Option": "Barium",
+    "Option1": "Barium",
+    "Option2": "Iodine",
+    "Option3": "Gadolinium",
+    "Option4": "Water",
+    "Option5": "Iron"
+  },
+  {
+    "S.no": 194,
+    "Question": "What type of radiation is used in CT scans?",
+    "Correct Option": "X-rays",
+    "Option1": "X-rays",
+    "Option2": "Alpha particles",
+    "Option3": "Beta particles",
+    "Option4": "Gamma radiation",
+    "Option5": "Radio waves"
+  },
+  {
+    "S.no": 195,
+    "Question": "What is the basic principle of obtaining images in radiography?",
+    "Correct Option": "Absorption of X-rays by different tissues ",
+    "Option1": "Absorption of X-rays by different tissues ",
+    "Option2": "Reflection of sound waves ",
+    "Option3": "Magnetic alignment of hydrogen nuclei ",
+    "Option4": "Emission of gamma rays from a tracer ",
+    "Option5": "Detection of heat patterns "
+  },
+  {
+    "S.no": 196,
+    "Question": "What is the basic principle of obtaining images in ultrasound?",
+    "Correct Option": "Reflection of sound waves",
+    "Option1": "Reflection of sound waves",
+    "Option2": "Absorption of X-rays by different tissues ",
+    "Option3": "Magnetic alignment of hydrogen nuclei ",
+    "Option4": "Emission of gamma rays from a tracer",
+    "Option5": "Detection of heat patterns "
+  },
+  {
+    "S.no": 197,
+    "Question": "What is the basic principle of obtaining images in CT scan?",
+    "Correct Option": "Absorption of X-rays by different tissues ",
+    "Option1": "Absorption of X-rays by different tissues ",
+    "Option2": "Reflection of sound waves ",
+    "Option3": "Magnetic alignment of hydrogen nuclei ",
+    "Option4": "Emission of gamma rays from a tracer ",
+    "Option5": "Detection of heat patterns "
+  },
+  {
+    "S.no": 198,
+    "Question": "What is the basic principle of obtaining images in MRI?",
+    "Correct Option": "Magnetic alignment of hydrogen nuclei ",
+    "Option1": "Magnetic alignment of hydrogen nuclei ",
+    "Option2": "Reflection of sound waves ",
+    "Option3": "Absorption of X-rays by different tissues ",
+    "Option4": "Emission of gamma rays from a tracer",
+    "Option5": "Detection of heat patterns "
+  },
+  {
+    "S.no": 199,
+    "Question": "10 months baby has abdominal distention, vomiting, absence of stool for the last 2 days. A pediatrician suspects small bowel obstruction. Which imaging technique should be performed in this case to diagnose intussusception?",
+    "Correct Option": "Abdominal  Ultrasound",
+    "Option1": "Abdominal  Ultrasound",
+    "Option2": "Small bowel follow through",
+    "Option3": "Enteroclysis",
+    "Option4": "MRI of the abdomen",
+    "Option5": "CT of the abdomen"
+  },
+  {
+    "S.no": 200,
+    "Question": "24 years old female has sudden, intense, wave-like pain which started yesterday starting in the flank and migrating downward. She has noticed blood in urine , frequent and painful urination. Which diagnostic imaging method in this case you should order to reveal renal colic?",
+    "Correct Option": "Abdominal CT scan ",
+    "Option1": "Abdominal CT scan ",
+    "Option2": "Abdominal MRI",
+    "Option3": "Doppler ultrasound of the abdomen",
+    "Option4": "Abdominal  X-ray",
+    "Option5": "Renal arteries angiography"
+  }
+]
